@@ -10,4 +10,5 @@ Jorge Cárdenas Caballero
 * [Alberto Bricio](https://github.com/albertobricio/IWVG.SwC.AlbertoBricio)
 
 ## Mejoras
+[Mejora 1](Mejoras#mejora-1-iniciales-del-usuario-clase-user)
 
