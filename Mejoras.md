@@ -1,0 +1,43 @@
+#Mejoras
+En esta página se detallan las mejoras propuestas para la práctica.
+
+### Mejora 1: Iniciales del usuario clase User
+
+Se propone un cambio en la clase User para que el método initials devuelva las iniciales del nombre y primer apellido del usuario en vez de la inicial del nombre como ocurre actualmente.
+
+Ejemplos:
+
+`name: Jose Juan`
+`familyName: Toscano`
+`resultado: J. T.`
+
+`name: Daniel`
+`familyName: Merillas Prieto`
+`resultado: D. M.`
+
+`name: Juan`
+`familyName: Rodríguez de Jesús`
+`resultado: J. R.`
+
+### Mejora 2: Distancia entre dos puntos de la clase Point
+
+Se propone un cambio en la clase Point para poder calcular la distancia entre nuestro punto y otro punto en el mismo plano, siendo la cabecera de la función: `public double distance(Point p)`. La distancia entre los dos puntos se calculará siguiendo la fórmula: ![Distancia](http://www.profesorenlinea.cl/imagengeometria/Distancia_entre_dos_puntos_image001.gif)
+
+Ejemplos:
+
+`punto 1 = (1,2)`
+`punto 2 = (3,4)`
+`resultado: 2.8284`
+
+### Mejora 3: Eliminar elementos de la colección
+
+Se propone un cambio en la clase DecimalCollection para añadir un método que permita eliminar un elemento de la colección en un índice específico, siendo la cabecera de la función: `public void remove(int index)`
+
+Ejemplos:
+
+`colección = (1.15,2.22,3.45)`
+`remove(1)`
+`resultado: (1.15,3.45)`
+
+
+
