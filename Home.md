@@ -12,5 +12,5 @@ Jorge Cárdenas Caballero
 ## Mejoras
 * [Mejora 1: Inciales de usuario en clase User](Mejoras#mejora-1-iniciales-del-usuario-clase-user)
 * [Mejora 2: Distancia entre dos puntos de la clase Point](Mejoras#mejora-2-distancia-entre-dos-puntos-de-la-clase-point)
-* [Mejora 3: Eliminar elementos de la colección de la clase DecimalPoint](Mejoras#mejora-3-eliminar-elementos-de-la-colección-de-la-clase-decimapoint)
+* [Mejora 3: Eliminar elementos de la colección de la clase DecimalPoint](Mejoras#mejora-3-eliminar-elementos-de-la-colección-de-la-clase-decimacollection)
 
