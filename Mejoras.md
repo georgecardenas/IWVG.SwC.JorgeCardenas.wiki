@@ -25,7 +25,7 @@ Ejemplo:
 `punto 2 = (3,4)`
 `resultado: 2.8284`
 
-### Mejora 3: Eliminar elementos de la colección de la clase DecimaPoint
+### Mejora 3: Eliminar elementos de la colección de la clase DecimaCollection
 
 Se propone un cambio en la clase DecimalCollection para añadir un método que permita eliminar un elemento de la colección en un índice específico, siendo la cabecera de la función: `public void remove(int index)`
 
