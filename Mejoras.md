@@ -37,6 +37,7 @@ Ejemplo:
 
 
 ### Mejora 4: Añadir el método es isPropia a la clase Fraction
+
 Se propone un cambio en la clase Fraction para poder saber si la fracción es propia. Una fracción es propia si el numerador es menor que el denominador.
 
 La cabecera de la función será la siguiente: `public boolean isPropia()`.
@@ -51,9 +52,23 @@ Ejemplos:
 `denominador: 5`
 `resultado: true`
 
-### Mejora 5: Eliminar elementos de la colección de la clase DecimaPoint
+### Mejora 5: Sumar fracciones de la clase Fraction
 
-### Mejora 6: Eliminar elementos de la colección de la clase DecimaPoint
+Se propone un cambio en la clase Fraction para poder sumar un objeto Fraction a otro sobre sí mismo. La suma se realizará sin simplificación de numerador y denominador.
+
+La cabecera de la función será la siguiente: `public void suma(Fraction fraction)`.
+
+Ejemplos:
+
+`num1:2, den1: 5`
+`num2:3, den2: 2`
+`resultado: num: 19, den:10`
+
+`num1:1, den1: 3`
+`num2:2, den2: 6`
+`resultado: num: 12, den:18`
+
+### Mejora 6: Crear función isUnitaria para la clase Fraction
 
 
 
