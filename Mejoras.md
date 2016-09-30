@@ -70,5 +70,18 @@ Ejemplos:
 
 ### Mejora 6: Crear función isUnitaria para la clase Fraction
 
+Se propone un cambio en la clase Fraction para poder obtener si una fracción es unitaria o no.
 
+La cabecera de la función será la siguiente: `public void isUnitaria()`.
+
+Ejemplos:
+
+`num1:2, den1: 5`
+`resultado: false`
+
+`num1:2, den1: 2`
+`resultado: true`
+
+`num1:24, den1: 24`
+`resultado: true`
 
