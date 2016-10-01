@@ -36,11 +36,11 @@ Ejemplo:
 `resultado: (1.15,3.45)`
 
 
-### Mejora 4: Añadir el método es isPropia a la clase Fraction
+### Mejora 4: Añadir el método es isProper a la clase Fraction
 
 Se propone un cambio en la clase Fraction para poder saber si la fracción es propia. Una fracción es propia si el numerador es menor que el denominador.
 
-La cabecera de la función será la siguiente: `public boolean isPropia()`.
+La cabecera de la función será la siguiente: `public boolean isProper()`.
 
 Ejemplos:
 
@@ -56,7 +56,7 @@ Ejemplos:
 
 Se propone un cambio en la clase Fraction para poder sumar un objeto Fraction a otro sobre sí mismo. La suma se realizará sin simplificación de numerador y denominador.
 
-La cabecera de la función será la siguiente: `public void suma(Fraction fraction)`.
+La cabecera de la función será la siguiente: `public void sum(Fraction fraction)`.
 
 Ejemplos:
 
@@ -70,18 +70,15 @@ Ejemplos:
 
 ### Mejora 6: Crear función isUnitaria para la clase Fraction
 
-Se propone un cambio en la clase Fraction para poder obtener si una fracción es unitaria o no.
+Se propone un cambio en la clase Fraction para poder obtener si una fracción es unitaria o no. Una fracción es unitaria si su numerador es igual a 1.
 
-La cabecera de la función será la siguiente: `public void isUnitaria()`.
+La cabecera de la función será la siguiente: `public void isUnit()`.
 
 Ejemplos:
 
-`num1:2, den1: 5`
-`resultado: false`
+`num1:1, den1: 5`
+`resultado: true`
 
 `num1:2, den1: 2`
-`resultado: true`
-
-`num1:24, den1: 24`
-`resultado: true`
+`resultado: false`
 
