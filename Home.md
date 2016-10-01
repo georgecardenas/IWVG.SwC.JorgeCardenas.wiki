@@ -17,7 +17,7 @@ Jorge Cárdenas Caballero
 * [Mejora 3: Eliminar elementos de la colección de la clase DecimalPoint](Mejoras#mejora-3-eliminar-elementos-de-la-colección-de-la-clase-decimacollection)
 
 ### Paquete de mejoras 2
-* [Mejora 4: Añadir el método es isPropia a la clase Fraction](Mejoras#mejora-4-a%C3%B1adir-el-m%C3%A9todo-es-ispropia-a-la-clase-fraction)
+* [Mejora 4: Añadir el método es isProper a la clase Fraction](Mejoras#mejora-4-añadir-el-método-es-isproper-a-la-clase-fraction)
 * [Mejora 5: Sumar fracciones de la clase Fraction](Mejoras#mejora-5-sumar-fracciones-de-la-clase-fraction)
-* [Mejora 6: Crear función isUnitaria para la clase Fraction](MMejoras#mejora-6-crear-funci%C3%B3n-isunitaria-para-la-clase-fraction)
+* [Mejora 6: Crear función isUnit para la clase Fraction](MMejoras#mejora-6-crear-funci%C3%B3n-isunitaria-para-la-clase-fraction)
 
