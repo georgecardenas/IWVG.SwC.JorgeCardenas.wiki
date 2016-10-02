@@ -72,7 +72,7 @@ Ejemplos:
 
 Se propone un cambio en la clase Fraction para poder obtener si una fracción es unitaria o no. Una fracción es unitaria si su numerador es igual a 1.
 
-La cabecera de la función será la siguiente: `public void isUnit()`.
+La cabecera de la función será la siguiente: `public boolean isUnit()`.
 
 Ejemplos:
 
