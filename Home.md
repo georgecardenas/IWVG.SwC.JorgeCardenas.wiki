@@ -19,5 +19,5 @@ Jorge Cárdenas Caballero
 ### Paquete de mejoras 2
 * [Mejora 4: Añadir el método es isProper a la clase Fraction](Mejoras#mejora-4-añadir-el-método-es-isproper-a-la-clase-fraction)
 * [Mejora 5: Sumar fracciones de la clase Fraction](Mejoras#mejora-5-sumar-fracciones-de-la-clase-fraction)
-* [Mejora 6: Crear función isUnit para la clase Fraction](MMejoras#mejora-6-crear-funci%C3%B3n-isunitaria-para-la-clase-fraction)
+* [Mejora 6: Crear función isUnit para la clase Fraction](Mejoras#mejora-6-crear-función-isunit-para-la-clase-fraction)
 
