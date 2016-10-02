@@ -68,7 +68,7 @@ Ejemplos:
 `num2:2, den2: 6`
 `resultado: num: 12, den:18`
 
-### Mejora 6: Crear función isUnitaria para la clase Fraction
+### Mejora 6: Crear función isUnit para la clase Fraction
 
 Se propone un cambio en la clase Fraction para poder obtener si una fracción es unitaria o no. Una fracción es unitaria si su numerador es igual a 1.
 
